@@ -17,11 +17,11 @@ def download_playlist_audio(playlist_url, base_output_folder="Music_Downloads"):
         'postprocessors': [{
             'key': 'FFmpegExtractAudio',
             'preferredcodec': 'mp3',   # Convert to mp3
-            'preferredquality': '192', # 192kbps is a good balance of quality and file size
+            'preferredquality': '320', # 320kbps is the best quality for MP3
         }],
     }
 
-    print(f"Connecting to playlist: {playlist_url}")
+    print(f"Connecting to playlist: {playlist_url}") 
     print("This might take a moment to fetch the video list...\n")
     
     # Execute the download
